@@ -133,6 +133,7 @@
             // listBoxResults
             // 
             listBoxResults.FormattingEnabled = true;
+            listBoxResults.Items.AddRange(new object[] { " " });
             listBoxResults.Location = new Point(12, 472);
             listBoxResults.Name = "listBoxResults";
             listBoxResults.Size = new Size(534, 184);
