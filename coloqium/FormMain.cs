@@ -148,7 +148,7 @@ namespace coloqium
         }
         private void buttonRestart_Click(object sender, EventArgs e)
         {
-            AskAndRestart();
+            StartNewQuiz();
         }
         private void aboutToolStripMenuItem_Click(object sender, EventArgs e)
         {
