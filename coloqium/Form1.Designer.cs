@@ -35,6 +35,7 @@
             начатьЗановоToolStripMenuItem = new ToolStripMenuItem();
             справкаToolStripMenuItem = new ToolStripMenuItem();
             оПрограммеToolStripMenuItem = new ToolStripMenuItem();
+            button1 = new Button();
             menuStripMenu.SuspendLayout();
             SuspendLayout();
             // 
@@ -92,11 +93,21 @@
             оПрограммеToolStripMenuItem.Size = new Size(180, 22);
             оПрограммеToolStripMenuItem.Text = "О программе";
             // 
+            // button1
+            // 
+            button1.Location = new Point(561, 154);
+            button1.Name = "button1";
+            button1.Size = new Size(75, 23);
+            button1.TabIndex = 3;
+            button1.Text = "button1";
+            button1.UseVisualStyleBackColor = true;
+            // 
             // FormMain
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1179, 691);
+            Controls.Add(button1);
             Controls.Add(buttonNext);
             Controls.Add(buttonAgain);
             Controls.Add(menuStripMenu);
@@ -118,5 +129,6 @@
         private ToolStripMenuItem начатьЗановоToolStripMenuItem;
         private ToolStripMenuItem справкаToolStripMenuItem;
         private ToolStripMenuItem оПрограммеToolStripMenuItem;
+        private Button button1;
     }
 }
