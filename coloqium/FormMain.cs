@@ -152,12 +152,7 @@ namespace coloqium
         }
         private void aboutToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            MessageBox.Show(
-                "Викторина (5 вопросов)\nФакультет МиКН СОГУ",
-                "О программе",
-                MessageBoxButtons.OK,
-                MessageBoxIcon.Information
-            );
+            
         }
     }
     }
