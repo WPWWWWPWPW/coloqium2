@@ -79,8 +79,8 @@
             // 
             тестToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { начатьЗановоToolStripMenuItem });
             тестToolStripMenuItem.Name = "тестToolStripMenuItem";
-            тестToolStripMenuItem.Size = new Size(48, 20);
-            тестToolStripMenuItem.Text = "Текст";
+            тестToolStripMenuItem.Size = new Size(42, 20);
+            тестToolStripMenuItem.Text = "Тест";
             // 
             // начатьЗановоToolStripMenuItem
             // 
